@@ -1,0 +1,8 @@
+services:
+  ibkr-client-portal-gateway:
+    build: ./ibkr-client-portal-gateway
+    container_name: ibkr-client-portal-gateway
+    env_file: .env
+    ports:
+      - "5000:5000"
+    restart: on-failure
